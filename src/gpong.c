@@ -150,7 +150,7 @@ Int main(Int argc, Char **argv) {
 
 	cfg.w = 800;
 	cfg.h = 600;
-	cfg.name = "«saevite window title»";
+	cfg.name = "gpong";
 
 	gooey_init(&gctx, &cfg);
 
